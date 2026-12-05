@@ -1,6 +1,6 @@
 ### **Hi there 👋**
 
-We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, Artemis Lab, and RILS Lab).
+We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, ARTEMIS Lab, and RILS Lab).
 
 <p align="center">
   <img src="https://github.com/inha-united-athome/.github/raw/main/profile/inha-united_2.png" width="300" />
@@ -14,7 +14,7 @@ We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, Artemis 
 
 | Category | Link |
 |---|---|
-| **🌐 Website** | <a href="https://inha-united.github.io/Home2026/"><img src="https://img.shields.io/badge/Official_Website-00529B?style=flat" height="24"/></a> |
+| **🌐 Website** | <a href="https://inha-united-athome.github.io/Home/"><img src="https://img.shields.io/badge/Official_Website-00529B?style=flat" height="24"/></a> |
 | **📄 Team Descriptor 2026** | <a href="https://github.com/inha-united-athome/.github/raw/main/profile/Inha_United_Team_Description_Paper.pdf"><img src="https://img.shields.io/badge/Team_Description_Paper-FFA500?style=flat" height="24"/></a> |
 | **📺 YouTube** | <a href="https://www.youtube.com/@Inha-United_Home"><img src="https://img.shields.io/badge/YouTube_Channel-FF0000?style=flat" height="24"/></a> |
 
@@ -85,37 +85,35 @@ We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, Artemis 
 </p>
 
 ### Core Members
-`Minho Lee`  `Dongjin Cho` `Minho Lee`  `Jungtae Kim`  `Gunwoo Park`  `Jihyun Han`  `Sanghyun Lee`  `Wonhyuk Jung` 
+`Dongjin Cho`  `Minho Lee`  `Minho Lee`  `Wonhyuk Jung`  `Jihyun Han`  `Jungtae Kim`  `Sanghyun Lee`  `Changhyeon Son`  `Sohee Kim`  `Doyeon Lee`  `Seoneum Kim`  `Tahira Baylarova`
 
 <br/>
 
 ## Participating Institutions
 
-<table align="center" bgcolor="white">
+<table align="center">
   <tr>
-    <td align="center" bgcolor="white">
+    <td align="center">
       <a href="https://sparolab.github.io" target="_blank">
-        <img src="/profile/sparo.png" width="150" height="90"/><br />
-        <br />
+        <img src="/profile/lab_sparo.png" width="160" height="80" alt="SPARO Lab"/><br />
         <b>SPARO Lab</b>
       </a>
     </td>
-    <td align="center" bgcolor="white">
+    <td align="center">
       <a href="https://rcv-inha.notion.site/webhome" target="_blank">
-        <img src="/profile/RCVLAB.png" width="150" height="80" /><br />
+        <img src="/profile/lab_rcv.png" width="160" height="80" alt="RCV Lab"/><br />
         <b>RCV Lab</b>
       </a>
     </td>
-    <td align="center" bgcolor="white">
+    <td align="center">
       <a href="https://artemis-inha.github.io/" target="_blank">
-        <img src="https://artemis-inha.github.io/assets/images/logo.jpg" width="150" height="100"/><br />
-        <br />
+        <img src="/profile/lab_artemis.png" width="160" height="80" alt="ARTEMIS Lab"/><br />
         <b>ARTEMIS Lab</b>
       </a>
     </td>
-    <td align="center" bgcolor="white">
-      <a href="https://wjahn.github.io/rils/" target="_blank">
-        <img src="https://wjahn.github.io/rils/assets/images/logo_inha.png" width="130" height="80"/><br />
+    <td align="center">
+      <a href="https://rils.inha.ac.kr/" target="_blank">
+        <img src="/profile/lab_rils.png" width="160" height="80" alt="RILS Lab"/><br />
         <b>RILS Lab</b>
       </a>
     </td>
