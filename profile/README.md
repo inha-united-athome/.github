@@ -15,7 +15,7 @@ We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, ARTEMIS 
 | Category | Link |
 |---|---|
 | **🌐 Website** | <a href="https://inha-united-athome.github.io/Home/"><img src="https://img.shields.io/badge/Official_Website-00529B?style=flat" height="24"/></a> |
-| **📄 Team Descriptor 2026** | <a href="https://github.com/inha-united-athome/.github/raw/main/profile/Inha_United_Team_Description_Paper.pdf"><img src="https://img.shields.io/badge/Team_Description_Paper-FFA500?style=flat" height="24"/></a> |
+| **📄 Team Description Paper 2027** | <a href="https://github.com/inha-united-athome/.github/raw/main/profile/Inha_United_Team_Description_Paper.pdf"><img src="https://img.shields.io/badge/Team_Description_Paper-FFA500?style=flat" height="24"/></a> |
 | **📺 YouTube** | <a href="https://www.youtube.com/@Inha-United_Home"><img src="https://img.shields.io/badge/YouTube_Channel-FF0000?style=flat" height="24"/></a> |
 
 ## **System Overview**
@@ -25,6 +25,24 @@ We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, ARTEMIS 
 </p>
 
 ## **Hardware Setup**
+
+### DURUMI (2027 Platform)
+
+<p align="center">
+  <img src="https://github.com/inha-united-athome/.github/raw/main/profile/durumi_cad.webp" width="245" />
+  <img src="https://github.com/inha-united-athome/.github/raw/main/profile/durumi_proto.webp" width="245" />
+  <br/>
+  <b>DURUMI</b> (CAD design · lab prototype)
+</p>
+
+- **Robot Platform:** Dual-arm mobile manipulator with a holonomic base (3 omni-wheels, up to 1.0 m/s)  
+- **Arms:** 2× AgileX PiPER, each on its own vertical lift (floor to about 1.5 m)  
+- **Computing:** NVIDIA Jetson Thor (VLA · LLM), NUC 15 Pro (sensing · navigation · BT), NUCLEO-G474RE (base control)  
+- **Cameras:** Intel RealSense D455 (head), D405 (wrists)  
+- **LiDAR:** Livox MID-360 (3D), LakiBeam (2D)  
+- **Power:** Swappable Greenworks 24 V packs (96 Wh each)
+
+### RB-Y1 (2026 Platform)
 
 <p align="center">
   <img src="https://github.com/inha-united-athome/.github/raw/main/profile/inha-united-hardware.png" width="500" />
@@ -81,7 +99,7 @@ We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, ARTEMIS 
 
 ### Principal Investigators
 <p align="left">
-  <code><b>Yonggun Cho</b></code> &nbsp; <code><b>Inwook Shim</b></code> &nbsp; <code><b>Junwoo Jang</b></code> &nbsp; <code><b>Woojin Ahn</b></code>
+  <code><b>Younggun Cho</b></code> &nbsp; <code><b>Inwook Shim</b></code> &nbsp; <code><b>Junwoo Jang</b></code> &nbsp; <code><b>Woojin Ahn</b></code>
 </p>
 
 ### Core Members
