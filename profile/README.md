@@ -70,12 +70,12 @@ We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, ARTEMIS 
   - [inha-rby1-dataset](https://github.com/inha-united-athome/inha-rby1-dataset) - Real-world RB-Y1 humanoid demonstration dataset for diverse manipulation tasks
 
 - 🦾 **Manipulation**
-  - [rby1_inha_moveit](https://github.com/inha-united-athome/rby1_inha_moveit) - RBY1 a.1.1 model MoveIt config
+  - [inha_rby1_moveit](https://github.com/inha-united-athome/inha_rby1_moveit) - RBY1 a.1.1 model MoveIt config
   - [anyplace](https://github.com/inha-united-athome/anyplace) - AnyPlace: Learning Generalized Object Placement for Robot Manipulation
   - [GrasGen_inha](https://github.com/inha-united-athome/GraspGen_inha) - GraspGen integration for Inha-United (grasp generation module)
   - [inha_control_client](https://github.com/inha-united-athome/inha_control_client) - ROS 2 package for dual-arm grasp execution
   - [inha_rby1_moveit](https://github.com/inha-united-athome/inha_rby1_moveit) - MoveIt 2 configuration package for RBY1 robot.
-  - [inha_dual_arm_allocation](https://github.com/inha-united-athome/inha_dual_arm_allocation) - intelligent arm selection in dual-arm robotic systems 
+  - inha_dual_arm_allocation - intelligent arm selection in dual-arm robotic systems 
 
 
 - 🗺️ **Navigation**
