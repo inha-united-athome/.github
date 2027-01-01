@@ -88,12 +88,12 @@ We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, ARTEMIS 
 
 - 🗣️ **Human-Robot Interaction**
   - [inha_audio](https://github.com/inha-united-athome/inha_audio) - Audio processing and speech recognition
-  - [inha_face](https://github.com/inha-united-athome/inha_face) - Face recognition and processing
+  - inha_face - Face recognition and processing
 
 - 🛠️ **Utilities & Tools**
   - [easy_handeye2](https://github.com/inha-united-athome/easy_handeye2) - Automated, hardware-independent Hand-Eye Calibration for ROS2
-  - [inha_bt](https://github.com/inha-united-athome/inha_bt) - Behavior Tree implementation for task planning
-  - [RobotUI](https://github.com/inha-united-athome/RobotUI) - WebUI for checking robot and sensors condition
+  - inha_bt - Behavior Tree implementation for task planning
+  - RobotUI - WebUI for checking robot and sensors condition
   
 ## Research Team
 
