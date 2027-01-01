@@ -66,28 +66,27 @@ We are **Inha-United**, a multi-lab research group (RCV Lab, SPARO Lab, ARTEMIS 
   - [rby1_LIBERO](https://github.com/inha-united-athome/rby1_LIBERO) - LIBERO benchmark integration for RB-Y1
 
 - 📊 **Datasets**
-  - [rby1-lerobot_dataset](https://github.com/inha-united-athome/rby1-lerobot_dataset) - LeRobot compatible dataset for RB-Y1
+  - rby1-lerobot_dataset - LeRobot compatible dataset for RB-Y1
   - [inha-rby1-dataset](https://github.com/inha-united-athome/inha-rby1-dataset) - Real-world RB-Y1 humanoid demonstration dataset for diverse manipulation tasks
 
 - 🦾 **Manipulation**
-  - [inha_rby1_moveit](https://github.com/inha-united-athome/inha_rby1_moveit) - RBY1 a.1.1 model MoveIt config
   - [anyplace](https://github.com/inha-united-athome/anyplace) - AnyPlace: Learning Generalized Object Placement for Robot Manipulation
   - [GrasGen_inha](https://github.com/inha-united-athome/GraspGen_inha) - GraspGen integration for Inha-United (grasp generation module)
-  - [inha_control_client](https://github.com/inha-united-athome/inha_control_client) - ROS 2 package for dual-arm grasp execution
-  - [inha_rby1_moveit](https://github.com/inha-united-athome/inha_rby1_moveit) - MoveIt 2 configuration package for RBY1 robot.
+  - inha_control_client - ROS 2 package for dual-arm grasp execution
+  - inha_rby1_moveit - MoveIt 2 configuration package for RBY1 robot.
   - inha_dual_arm_allocation - intelligent arm selection in dual-arm robotic systems 
 
 
 - 🗺️ **Navigation**
-  - [rby1_inha_nav2](https://github.com/inha-united-athome/rby1_inha_nav2) - Navigation stack for RB-Y1
-  - [frontier_exploration_ros2](https://github.com/inha-united-athome/frontier_exploration_ros2) - ROS2 package for frontier exploration based on explore_lite
+  - rby1_inha_nav2 - Navigation stack for RB-Y1
+  - frontier_exploration_ros2 - ROS2 package for frontier exploration based on explore_lite
 
 - 👁️ **Perception & Vision**
   - [FoundationPoseROS2](https://github.com/inha-united-athome/FoundationPoseROS2) - RTX 50xx (Blackwell) GPU support with CUDA 12.8 & PyTorch 2.7+ for ROS2 Humble
-  - [inha_perception](https://github.com/inha-united-athome/inha_perception) - Perception modules for inha-united
+  - inha_perception - Perception modules for inha-united
 
 - 🗣️ **Human-Robot Interaction**
-  - [inha_audio](https://github.com/inha-united-athome/inha_audio) - Audio processing and speech recognition
+  - inha_audio - Audio processing and speech recognition
   - inha_face - Face recognition and processing
 
 - 🛠️ **Utilities & Tools**
